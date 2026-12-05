@@ -43,7 +43,7 @@ Para un equipo de amigos que juega torneos amateurs (por ejemplo, una liga de ci
 
 ## Documentación
 
-El avance y las decisiones del proyecto se registran en [`docs/PROGRESO.md`](docs/PROGRESO.md).
+El avance y las decisiones del proyecto se registran en [`docs/Progreso.md`](docs/Progreso.md).
 
 ## Autor
 
